@@ -1,0 +1,15 @@
+# Auth / local data
+data/
+*.db
+.encryption_key
+C:/.encryption_key
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Streamlit
+.streamlit/secrets.toml
